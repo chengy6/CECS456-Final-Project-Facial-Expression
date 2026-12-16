@@ -1,0 +1,8 @@
+class_name,train,validation,test,kaggle_train_available
+angry,3596,399,958,3995
+disgust,392,44,111,436
+fear,3687,410,1024,4097
+happy,6493,722,1774,7215
+sad,4347,483,1247,4830
+surprise,2854,317,831,3171
+neutral,4469,496,1233,4965

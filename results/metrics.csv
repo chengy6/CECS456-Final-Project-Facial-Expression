@@ -1,0 +1,3 @@
+model,test_accuracy,test_macro_f1
+scratch_cnn,0.5270270270,0.4564159120
+resnet18_transfer,0.5645026470,0.5172630157
